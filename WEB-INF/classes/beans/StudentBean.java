@@ -1,0 +1,17 @@
+// File: StudentBean.java
+package beans;
+
+public class StudentBean {
+    private String name;
+
+    public StudentBean() {
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getName() {
+        return name;
+    }
+}
